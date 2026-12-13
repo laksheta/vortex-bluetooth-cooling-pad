@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 474" role="img" aria-labelledby="title description">
+  <title id="title">Bluetooth Vortex cooling pad</title>
+  <desc id="description">A Windows laptop exchanges commands and duty acknowledgments with an ESP32. A MOSFET switches 12 volt power to the original cooling pad fan.</desc>
+  <defs>
+    <linearGradient id="background" x2="1" y2="1"><stop stop-color="#121d2b"/><stop offset="1" stop-color="#17283b"/></linearGradient>
+    <linearGradient id="screen" x2="0" y2="1"><stop stop-color="#263e55"/><stop offset="1" stop-color="#182937"/></linearGradient>
+    <pattern id="mesh" width="7" height="7" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r="1" fill="#657c8d"/></pattern>
+    <marker id="blue" markerWidth="9" markerHeight="9" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#79dbe9"/></marker>
+    <marker id="gold" markerWidth="9" markerHeight="9" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#ffbf7b"/></marker>
+    <path id="blade" d="M0 -6C-20 -10 -25 -29 -8 -47C2 -57 22 -54 37 -44C21 -40 12 -27 13 -11Z"/>
+  </defs>
+  <style>
+    text {font-family:system-ui,"Segoe UI",sans-serif}
+    .title {font-size:34px;font-weight:650;fill:#eff8ff}
+    .label {font-size:18px;font-weight:650;fill:#eff8ff}
+    .note {font-size:14px;fill:#a9bed0}
+    .signal {stroke:#79dbe9;fill:none;stroke-width:2.3;marker-end:url(#blue)}
+    .power {stroke:#ffbf7b;fill:none;stroke-width:2.3;marker-end:url(#gold)}
+  </style>
+  <rect width="1040" height="474" rx="22" fill="url(#background)"/>
+  <text class="title" x="42" y="62">Bluetooth Vortex Cooling Pad</text>
+  <text class="note" x="44" y="91">Windows control for the original two-wire fan</text>
+  <path d="M44 113H996" stroke="#354c61"/>
+  <g>
+    <rect x="58" y="163" width="246" height="154" rx="11" fill="#526c80"/>
+    <rect x="67" y="174" width="228" height="132" rx="5" fill="url(#screen)"/>
+    <circle cx="181" cy="169" r="2" fill="#101a24"/>
+    <path d="M59 312H304L322 330Q324 338 310 338H53Q40 338 42 330Z" fill="#8ca3b3"/>
+    <path d="M146 319H217L221 326H142Z" fill="#4b6578"/>
+    <rect x="93" y="192" width="176" height="96" rx="6" fill="#142334" stroke="#57748a"/>
+    <text x="105" y="215" fill="#eff8ff" font-size="15" font-weight="650">Fan control</text>
+    <g font-size="12" text-anchor="middle">
+      <rect x="105" y="226" width="46" height="24" rx="4" fill="#2a445c"/>
+      <rect x="157" y="226" width="46" height="24" rx="4" fill="#79dbe9"/>
+      <rect x="209" y="226" width="46" height="24" rx="4" fill="#2a445c"/>
+      <text x="128" y="242" fill="#e6f1fb">Off</text><text x="180" y="242" fill="#142334">Low</text><text x="232" y="242" fill="#e6f1fb">High</text>
+    </g>
+    <text x="105" y="271" fill="#a9bed0" font-size="13">Applied duty</text><text x="254" y="271" text-anchor="end" fill="#79dbe9" font-size="14" font-weight="650">60%</text>
+    <text class="label" x="181" y="376" text-anchor="middle">Windows laptop</text>
+    <text class="note" x="181" y="400" text-anchor="middle">Manual controls and temperature mode</text>
+  </g>
+  <path class="signal" d="M315 222H445"/>
+  <path class="signal" d="M447 253H318"/>
+  <text x="381" y="209" text-anchor="middle" fill="#79dbe9" font-size="14">BLE command</text>
+  <text x="381" y="278" text-anchor="middle" fill="#79dbe9" font-size="14">Applied duty</text>
+  <g>
+    <rect x="458" y="188" width="115" height="102" rx="10" fill="#1d5556" stroke="#62a8a3"/>
+    <path d="M465 206H566M465 271H566" stroke="#9cbcb2" stroke-width="6" stroke-dasharray="4 5"/>
+    <rect x="474" y="217" width="52" height="43" rx="3" fill="#99a9af"/>
+    <path d="M479 230H487V221H495V230H502V221H510V230H520" fill="none" stroke="#3a5362" stroke-width="2"/>
+    <rect x="535" y="229" width="22" height="18" rx="2" fill="#172936"/>
+    <path d="M541 226V250M551 226V250" stroke="#abc1c8" stroke-width="2" stroke-dasharray="2 3"/>
+    <rect x="457" y="230" width="11" height="18" rx="2" fill="#c1cbd1"/>
+    <text class="label" x="515" y="320" text-anchor="middle">ESP32</text>
+    <text class="note" x="515" y="342" text-anchor="middle">USB-powered</text>
+  </g>
+  <path class="signal" d="M575 238H622"/>
+  <text x="602" y="222" text-anchor="middle" fill="#79dbe9" font-size="13">PWM</text>
+  <g>
+    <rect x="630" y="200" width="100" height="78" rx="9" fill="#253b50" stroke="#678095"/>
+    <path d="M662 239H677M677 226V251M686 222V230M686 235V243M686 248V256M686 226H698V215M686 252H698V263" stroke="#e6f1fb" stroke-width="2" fill="none"/>
+    <text class="label" x="680" y="320" text-anchor="middle">MOSFET</text>
+    <text class="note" x="680" y="342" text-anchor="middle">Fan driver</text>
+  </g>
+  <path class="power" d="M731 238H788"/>
+  <path class="power" d="M680 390V354"/>
+  <rect x="623" y="393" width="114" height="32" rx="5" fill="#392f2c" stroke="#af805d"/>
+  <text x="680" y="414" text-anchor="middle" fill="#ffbf7b" font-size="14">12 V supply</text>
+  <path d="M515 354V374H663" stroke="#9fb7c9" stroke-width="1.5" stroke-dasharray="5 5" fill="none"/>
+  <text x="518" y="396" fill="#a9bed0" font-size="13">Common ground</text>
+  <g>
+    <path d="M801 162H965L993 302Q995 316 980 320H797Q783 317 784 302Z" fill="#476276" stroke="#8aa4b6" stroke-width="2"/>
+    <path d="M810 174H956L979 299H799Z" fill="#1c2b3b" stroke="#5e788b"/>
+    <path d="M810 174H956L979 299H799Z" fill="url(#mesh)"/>
+    <circle cx="888" cy="237" r="58" fill="#1d3144" stroke="#7594ab" stroke-width="2"/>
+    <g transform="translate(888 237)" fill="#557b96">
+      <use href="#blade"/><use href="#blade" transform="rotate(72)"/><use href="#blade" transform="rotate(144)"/><use href="#blade" transform="rotate(216)"/><use href="#blade" transform="rotate(288)"/>
+      <circle r="13" fill="#9bbacb"/>
+    </g>
+    <path d="M820 320V327H847V320M928 320V327H956V320" fill="#8aa4b6"/>
+    <text class="label" x="888" y="376" text-anchor="middle">Vortex cooling pad</text>
+    <text class="note" x="888" y="400" text-anchor="middle">Original 120 mm, 12 V fan</text>
+  </g>
+</svg>

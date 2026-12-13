@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+build/
+dist/
+logs/
+schematic/ltspice/*.net
+schematic/ltspice/*.raw
+schematic/ltspice/*.log
+schematic/ltspice/*.op.raw
+schematic/ltspice/*.fft
+schematic/ltspice/*.db
