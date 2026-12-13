@@ -2,11 +2,19 @@
 
 A Windows laptop controls the existing 120 mm, two-wire Vortex cooling-pad fan over Bluetooth Low Energy. One USB-powered ESP32 switches the fan's separate 12 V supply through a MOSFET. The original knob board can be plugged back in.
 
+## First milestone · Bluetooth fan control
+
+- [ ] Use **Off, Low, and High** in the Windows app and verify the physical fan responds to each command.
+- [ ] Confirm that the app shows the duty cycle acknowledged by the ESP32 for each setting.
+- [ ] Calibrate **Low** on the actual fan and record at least ten consecutive successful starts from a complete stop at the selected duty. The app's initial 60% setting is a trial value.
+
+Bring up the driver over USB serial first, then follow the [bench test plan](tests/README.md) for the Bluetooth and fan startup checks.
+
 [![Windows laptop sending BLE commands to an ESP32 that switches a 12 V Vortex cooling-pad fan](visuals/overview.svg)](visuals/README.md)
 
 ## Status
 
-The prototype design targets an ESP32-WROOM-32 DevKit and an ASUS TUF Gaming A16 FA608UH. The firmware accepts a duty command and reports the duty it applied. The Windows app has **Off, Low, High** and an optional temperature mode. Low is adjustable and needs calibration on the actual fan. Reliable startup and cooling benefit are bench results to record.
+The prototype targets an ESP32-WROOM-32 DevKit and an ASUS TUF Gaming A16 FA608UH. The ESP32 firmware compiles, the LTspice model runs, and the Windows app has passed simulated Bluetooth and temperature-control checks. Physical fan testing is pending. PCB layout follows prototype validation.
 
 ## Project files
 
@@ -17,7 +25,3 @@ The prototype design targets an ESP32-WROOM-32 DevKit and an ASUS TUF Gaming A16
 - [ESP32 firmware and BLE protocol](firmware/README.md)
 - [Windows app](app/README.md)
 - [Build stages and test records](tests/README.md)
-
-## First milestone
-
-Bring up the driver over USB serial, then connect the app and verify **Off, Low, and High** end to end. Record the applied duty, measure whether Low starts from a complete stop on repeated attempts, and keep the original controller available for comparison. PCB layout follows prototype validation.
