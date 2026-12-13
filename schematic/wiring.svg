@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 520" role="img" aria-labelledby="title description">
+  <title id="title">Vortex low-side fan driver</title>
+  <desc id="description">The 12 V rail feeds the fan, bypass capacitors and clamp cathode. The fan return and clamp anode connect to the MOSFET drain. ESP32 GPIO25 drives the MOSFET gate through 150 ohms. A ten kilohm resistor pulls gate to source. The source joins ESP32 ground and 12 V supply negative.</desc>
+  <style>
+    text {font-family:system-ui,"Segoe UI",sans-serif;fill:#142940;font-size:16px}
+    .title {font-size:30px;font-weight:650}
+    .name {font-weight:650}
+    .note {fill:#496279;font-size:14px}
+    .net,.component {fill:none;stroke:#203b51;stroke-width:2.4;stroke-linejoin:round}
+    .rail {stroke:#a74b2c}
+    .gate {stroke:#167180}
+    .junction {fill:#203b51}
+  </style>
+  <rect width="1000" height="520" fill="#f4f8fb" rx="18"/>
+  <text class="title" x="36" y="51">12 V fan driver</text>
+  <text class="note" x="38" y="77">USB-powered ESP32 · Low-side N-channel MOSFET · Reversible fan connector</text>
+  <path d="M37 93H963" stroke="#bfceda"/>
+  <g>
+    <circle cx="90" cy="138" r="5" class="component"/>
+    <text class="name" x="40" y="127">J1 +</text>
+    <path class="net rail" d="M95 138H142M206 138H795"/>
+    <rect x="142" y="130" width="64" height="16" fill="#fff" stroke="#a74b2c" stroke-width="2.4"/>
+    <path class="net rail" d="M142 138H206"/>
+    <text class="name" x="165" y="120">F1</text>
+    <text class="name" x="283" y="121" style="fill:#a74b2c">+12 V</text>
+  </g>
+  <path class="net rail" d="M301 138V192M438 138V192M650 138V189M795 138V164"/>
+  <g class="component">
+    <path d="M280 192H322M280 207Q301 196 322 207"/>
+    <path d="M417 192H459M417 207H459"/>
+    <path d="M301 201V349M301 361V423M438 207V349M438 361V423"/>
+  </g>
+  <text x="270" y="183">+</text><text class="name" x="320" y="231">C1</text><text class="note" x="320" y="251">100 µF</text>
+  <text class="name" x="454" y="231">C2</text><text class="note" x="454" y="251">100 nF</text>
+  <g class="component">
+    <path d="M634 196H666M650 189V196M650 216V265"/>
+    <path d="M634 216H666L650 197Z" fill="#203b51"/>
+    <circle cx="795" cy="169" r="5"/>
+    <circle cx="795" cy="229" r="5"/>
+    <path d="M795 174V184M795 214V224M795 234V265"/>
+    <circle cx="795" cy="199" r="15"/>
+    <path d="M795 199l-8-4m8 4l4-8m-4 8l4 8"/>
+    <path d="M650 265H795V301"/>
+  </g>
+  <text class="name" x="669" y="202">D1</text><text class="note" x="669" y="224">SS34</text>
+  <text class="note" x="534" y="178">Stripe to +12 V</text>
+  <text class="name" x="820" y="174">J2 +</text>
+  <text class="name" x="820" y="204">M1</text><text class="note" x="852" y="204">12 V fan</text>
+  <text class="name" x="820" y="235">J2 −</text>
+  <text class="name" x="811" y="270">SW</text>
+  <rect x="42" y="286" width="171" height="104" rx="7" fill="#e5eef5" stroke="#6c879d" stroke-width="2"/>
+  <text class="name" x="61" y="316">ESP32 DevKit</text>
+  <text class="note" x="61" y="339">USB power / data</text>
+  <text x="135" y="362">GPIO25</text><text x="63" y="380">GND</text>
+  <path class="net gate" d="M213 355H231L237 347L245 363L253 347L261 363L269 347L277 363L283 355H743"/>
+  <text class="name" x="249" y="386">R1</text><text class="note" x="235" y="406">150 Ω</text>
+  <path class="net gate" d="M570 355V365L563 371L577 378L563 385L577 392L563 399L570 405V423"/>
+  <text class="name" x="592" y="386">R2</text><text class="note" x="592" y="405">10 kΩ</text>
+  <g class="component">
+    <path d="M743 329V376M755 318V335M755 342V359M755 366V383M755 325H795V301M755 350H780V376M755 376H795V423"/>
+    <path d="M766 346L757 350L766 354Z" fill="#203b51"/>
+  </g>
+  <text class="name" x="817" y="346">Q1</text><text class="note" x="817" y="366">AO3400A</text>
+  <circle cx="90" cy="423" r="5" class="component"/>
+  <path class="net" d="M95 423H795M131 390V423M438 423V452m-17 0h34m-27 7h20m-15 7h10"/>
+  <g class="junction">
+    <circle cx="301" cy="138" r="4"/><circle cx="438" cy="138" r="4"/><circle cx="650" cy="138" r="4"/>
+    <circle cx="795" cy="265" r="4"/><circle cx="570" cy="355" r="4"/><circle cx="780" cy="376" r="4"/>
+    <circle cx="131" cy="423" r="4"/><circle cx="301" cy="423" r="4"/><circle cx="438" cy="423" r="4"/><circle cx="570" cy="423" r="4"/>
+  </g>
+  <text class="name" x="42" y="430">J1 −</text>
+  <text class="note" x="466" y="457">Common ground / 12 V return</text>
+</svg>
