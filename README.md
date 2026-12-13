@@ -8,7 +8,7 @@ A Windows laptop controls the existing 120 mm, two-wire Vortex cooling-pad fan o
 - [ ] Confirm that the app shows the duty cycle acknowledged by the ESP32 for each setting.
 - [ ] Calibrate **Low** on the actual fan and record at least ten consecutive successful starts from a complete stop at the selected duty. The app's initial 60% setting is a trial value.
 
-Bring up the driver over USB serial first, then follow the [bench test plan](tests/README.md) for the Bluetooth and fan startup checks.
+Use the [Milestone 1 bench sheet](milestones/01-bluetooth-fan-control/README.md) for the test sequence and to record the results.
 
 [![Windows laptop sending BLE commands to an ESP32 that switches a 12 V Vortex cooling-pad fan](visuals/overview.svg)](visuals/README.md)
 
