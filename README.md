@@ -2,6 +2,8 @@
 
 A Windows laptop controls the existing 120 mm, two-wire Vortex cooling-pad fan over Bluetooth Low Energy. One USB-powered ESP32 switches the fan's separate 12 V supply through a MOSFET. The original knob board can be plugged back in.
 
+Standalone Windows temperature monitoring is being developed in [Temperature Logger](https://github.com/laksheta/temperature-logger). The first milestone is live CPU and GPU readings, followed by CSV logging and fan integration.
+
 ## First milestone · Bluetooth fan control
 
 - [ ] Use **Off, Low, and High** in the Windows app and verify the physical fan responds to each command.
